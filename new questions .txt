@@ -1,0 +1,401 @@
+a)
+
+X: carbonate (CO₃²⁻)
+Y: phosphate (PO₄³⁻)
+
+b)
+
+A: BaCO₃, which dissolves in water containing CO₂ to form Ba(HCO₃)₂
+B: Ba₃(PO₄)₂
+C: AgCl (so Z is AgNO₃) 
+ده ياخد الدرجه كامله 
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+a) Y comes first, then X.
+
+Y: qualitative analysis (identifies the components)
+X: quantitative analysis (finds their masses and percentages)
+
+b)
+
+A: Na₂CO₃
+B: NaHCO₃
+Z: CO₂
+
+Heating B:
+
+2NaHCO₃(aq) →Δ Na₂CO₃(aq) + H₂O(l) + CO₂(g)
+ده ياخد الدرجه كامله 
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+a) In order of increasing boiling point:
+
+HY < H₂X < HZ < H₂W
+
+Eq. 2: H₂X releases HY as gas, so HY < H₂X.
+Eq. 1: HZ is not released as gas, so H₂X < HZ.
+Eq. 3: H₂W releases HZ as gas, so HZ < H₂W.
+
+b) Detection occurred in equations 2 and 3, because a gas evolved. In equation 2, Y⁻ is detected, and in equation 3, Z⁻ is detected.
+ده ياخد الدرجه كامله 
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+a) Add X (NH₄OH) to both:
+
+E (AgCl) dissolves.
+D (Fe(OH)₃) doesn't dissolve.
+
+b)
+
+A: FeCl₂
+B: Fe(OH)₂
+C: NH₄Cl
+D: Fe(OH)₃
+E: AgCl
+F: Fe₂O₃
+
+c)
+
+Reduce F to iron:
+Fe₂O₃ + 3CO →(above 700°C) 2Fe + 3CO₂
+Heat iron with sulphur:
+Fe + S →Δ FeS
+Add dil. HCl to get H₂S:
+FeS + 2HCl → FeCl₂ + H₂S↑
+
+H₂S turns the lead(II) acetate paper black (PbS).
+ده ياخد الدرجه كامله 
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+a)
+
+Anion X: sulphide (S²⁻)
+Y: H₂S
+Z: NaCl
+
+(M is lead(II) acetate and H is AgNO₃.)
+
+b)
+
+CO₂ dissolves only Ag₂CO₃, so Ag₂CO₃ = 23 g.
+Ammonia then dissolves AgCl (B), so AgCl = 20 g.
+Percentage of B = 20 ÷ 60 × 100 = 33.33%
+
+c)
+
+A (PbS): black, insoluble in water.
+B (AgCl): white, insoluble in water, dissolves in ammonia, and turns violet in light.
+ده ياخد الدرجه كامله
+------------------------------------------------------------------------------------------------
+a)
+
+Z: Ca(HCO₃)₂
+X: CO₂
+
+b) Add dil. HCl:
+
+A (CaCO₃) dissolves and releases CO₂.
+B (CaSO₄) doesn't dissolve.
+
+c) BaSO₄ and PbSO₄ 
+ياخد الدرجه كامله 
+-----------------------------------------------------------------------------------------------------------------------
+a: number dilute is :3 
+number concentrated:5
+b: with Cl give a white ppt while with Br give yellowish wite 
+chemical eguation of (Cl) :Nacl +AgNO3 ➡️ NaNO3 + AgCl 
+Chemical equation of (Br) : NaBr + AgNo3➡️ NaNO3 + AgBr
+ياخد الدرجه كامله 
+---------------------------------------------------------------------------------------------------------------------
+a) Process Y is Qualitative analysis, Process X is Quantitative analysis Process (Y) comes first, then process (X) b) A: Na2CO3 (or K2CO3 or (NH4)2CO3) B: NaHCO3 (or KHCO3 or NH4HCO3) Z: CO2 Balanced equation upon heating B: 2NaHCO3(aq) Δ=> Na2CO3(aq) + H2O(l) + CO2(g)
+ياخد الدرجه كامله مش لازم يكتب equ يكون المضمون صح عموما 
+-----------------------------------------------------------------------------------------------------------------------
+a: in X the starch turned to (Yellow)/ while in Y starch turned to (Blue) 
+b: color precipitate of Z is (Yellowish white) / while color precipitate of W is ( yellow) 
+C: Q is oxidized and turns the color of potaassium dichromate from orange to green
+ياخد درجه كامله و عايزك تعمل احتمالات وتضيفها زي الي مكتوب 
+-----------------------------------------------------------------------------------------------------------------
+a : X is carbonate (CO3) / Y is sulphide (S) / Z is Sulphite (SO3) 
+b:  on A not effect / while in B turns a white precipitate to Black precipitate 
+ده نفس الكلام 
+---------------------------------------------------------------------------------------------------------------
+a: X anion is sulphide (S) / and compound Y is Hydrogen sulphide ( H2S) compound Z is soadium chloride ( NaCL) 
+B: 
+C: chimical formula of A is ( PbS2) turn lead acetete paper into black 
+Chimical formala of B is ( AgCl) dissolve in Ammoia solution 
+ياخد درجه كامله و عايزك تعمل احتمالات وتضيفها زي الي مكتوب 
+--------------------------------------------------------------------------------------------------------------
+a) To leave only Cu2+ in solution:
+Na2​SO4​​
+It precipitates PbSO4​ and CaSO4​, while copper sulfate remains soluble.
+b) To precipitate only Pb2+:
+NaCl​
+Pb2++2Cl−→PbCl2​↓ 
+نفس كلام 
+--------------------------------------------------------------------------------------------------------
+X=Na2​S
+Y=H2​S
+Z=AgNO3​
+A=Ag2​S, black
+B=AgCl, white
+Na2​S+2HCl→H2​S+2NaCl
+Percentage of precipitate B:
+6020​×100=33.3%​
+Properties:
+Ag2​S: black and insoluble in ammonia.
+AgCl: white and dissolves in ammonia. 
+نفس الكلام واهم حاجه يعني مثلا تتاكد ان 33.3 موجوده دي كدا بدرجه و شوف باقي السؤال و طلع احتمالات
+------------------------------------------------------------------------------------------------------------------------
+Z=CaCO3​
+X=CO2​
+A=CaO
+B=CaSO4​
+CaCO3​Δ​CaO+CO2​
+To distinguish A and B:
+CaO reacts with water to form Ca(OH)2​.
+CaSO4​ does not react in this way.
+Two other sulfate precipitates are:
+BaSO4​ and PbSO4 
+صح برضك 
+------------------------------------------------------------------------
+X is quantitative 
+Y is qualitative
+A :CO3
+B:HCO3
+Z:CO2
+نفس الكلام 
+-------------------------------------------------------
+X will turn orange to yellow 
+Y will turn vilote to blue 
+Z is yellowish color
+W is yellow color
+SO2 will change color to green by redcution it
+نفس الكلام 
+--------------------------------------------------------------------------------
+a)
+Z: Ba(HCO3)2
+X: CO2 
+b)
+by adding Dil HCl ppt A:(BaCo3) dissolves in it while ppt B:(BaSo4) will not dissolve
+c)pbSo4 (lead Sulphate)
+CaSo4(calcium sulphate) 
+نفس الكلام صح وطلع احتمالات 
+----------------------------------------------------------------------------------------
+A)
+X: carbonate
+Y: phosphate 
+B)
+A:Barium carbonte
+B: Barium phosphate
+C: Silver chloride
+نفس كلام 
+*----------------------------------------------------------------------------
+A)    x) turns a paper wet with starch yellow 
+Y)turns a paper with starch blue
+B)
+Z yellowish white
+W  yellow ppt
+
+C)
+A colorless gas that has an irritating smell,turns a paper wet with potassium dichromate from orange to green
+نفس كلام 
+----------------------------------------------------------------------------------------------
+A
+a)Hcl
+B)so2
+C)Br2
+D)No
+B 
+X)Nh3
+Y)I2
+Z)so2
+W)No2
+1
+The magnetic moment increases
+2
+Turns a paper with starch blue
+3
+Haber bosch method that catalyst is iron
+نفس كلام 
+--------------------------------------------------------------------------------------
+a) identify 
+X) I 
+Y) CO3
+Z) SO3
+W)Cl                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+b) 
+adding dil HCl on Ag2CO3                                                                                                                                                                                                                                                                                                                                                                                                                    (y) dissolve with effervescence CO2 while AgCl (w                                                                                                                                                 ) doesn't dissolve
+-------------------------------------------------------------------------
+a) A: HCl 
+B: HI
+C: HBr 
+D: NO
+b) X: NH3
+Y: I2
+Z: SO2
+W: NO2
+c) turns orange K2Cr2O7 green (magnetic moment increase from 0 to 3 ) unpaired electrons 
+2) turns starch paper blue 
+3) haber - bosch method 
+catalyst : iron (Fe) 
+نفس الكلام ياخد الدرجه كلها 
+--------------------------------------------------------------------
+A=HCl gas        B=HI            C=HBr         D=NO
+X=NH4OH          Y=I2         Z=SO2          W=NO2
+increases the magnetic moment
+turns blue in color 
+haber bosch method         iron (Fe)
+ده صح
+---------------------------------------------------------------------
+a)
+A = HCl
+B = CS2
+C = HBr
+D = NO
+
+b)
+X = NH3
+Y = CO2
+Z = H2O
+W = NO2
+
+c)
+1. Z = H2O has no effect on acidified orange K2Cr2O7.
+Cr remains Cr6+ with d0 configuration, so its magnetic moment remains zero and the orange color does not change.
+
+2. Y = CO2 has no effect on paper moistened with starch solution.
+No color change occurs.
+
+3. Gas X = NH3 is prepared industrially by Haber process.
+Catalyst used: Iron (Fe).
+ده صح برضك 
+----------------------------------------------------------------------
+a) Dilute sulphuric acid detects 3 anions S2- , SO3 2- , NO2- concentrated sulphric acid detects all 5 anions
+
+b) can distinguish between Br- and Cl- using silver nitrate solution followed by concentrated ammonia solution
+ نفس الكلام 
+---------------------------------------------------------------
+a) X : turns to yellow
+Y : turns to blue
+
+b) Z : yellowish white
+W : yellow
+
+c) gas Q : colorless gas with a pungent smell
+potassium dichromate : orange to green 
+نفس الكلام 
+--------------------------------------------------------
+a) Z : Ca(HCO3)2
+X : CO2
+
+b) B : doesn't dissolve
+A : dissolve
+
+c) Barium sulfate - Lead sulfate 
+both with white ppt 
+ياخد الدرجه كامله 
+-------------------------------------------------------
+a) A : HCl - B : HBr - C : HI - D : NO
+
+b) X : NH3 - Y : Br2 - Z : SO2 - W : NO2
+
+c) The magnetic moment increase
+
+2 ) orange-rad bromine vapors turns paper with yellow
+
+3) Haber-Bosch process 
+catalyst used iron Fe 
+نفس الكلام هنا مثلا ينقص درجه
+---------------------------------------------------------------------
+
+a) A is HCl / B is HI  / C is HBr / D is NO
+
+b) X is NH4 / Y is I / Z is SO2 / W is NO2
+
+c) 1: turns to green ( increase magnetic dipole moment)
+2: turns to Blue 
+3: Haber bosch / catalyst is Fe 
+نفس كلام هنا 
+-------------------------------------------------------------------
+a) A = HCl, 
+B = HI,
+ C = HBr, 
+D = NO
+b) X = NH3,
+ Y = I2, 
+Z = SO2, 
+W = NO2
+c)1. SO2 reduces acidified orange K2Cr2O7 to Cr³⁺, changing orange to green. Cr(VI) is diamagnetic (zero magnetic moment); Cr³⁺ is paramagnetic with 3 unpaired electrons, so the magnetic moment increases.
+2 I2 vapor turns starch-moistened paper blue/blue-black.
+3. Haber process; iron (Fe) catalyst.
+ده صح برضك واعمل احتمالات 
+-------------------------------------------------------------
+A
+X/CO2
+Z/ BA(HCO3)2
+
+B
+Add dilute HCl 
+A(BaCO3) dissolve
+B(BaSO4) not dissolve
+
+
+C
+CaSO4 and PbSO4 
+ده صح و ابقي خليه ميحسبش المسافه  
+--------------------------------------------------------
+AgCl
+Cus
+
+
+A and C both black
+ده صح 
+------------------------------------------------------------
+A CuS, B AgCl
+A and C 
+نفس الكلام
+----------------------------------
+A turns yellow, B turns blue
+yellowish white, yellow
+irritating smell, and turns orange pottasium dichromate green 
+نفس كلام 
+------------------------------------------------------
+(a)
+X=AgI
+Y=Ag2Co3
+W=AgCl
+Z=Ag2So3
+(b)
+Expose both precipitates to sunlight AgCl turns violet then black ,while AgCo3 stays white 
+درجه كامله 
+-----------------------------------------------------------------
+a) E dissolves In ammonie solution while D does not and make a ppt. 
+b)A: FeCl2 B:Fe(OH)2 C:NH4Cl D:Fe(OH)3 E:AgCl F:Fe2O3 
+c) reduction above 700 then reacting the Fe with S then adding HCl
+الدرجه كامله
+-------------------------------------------------------------------
+a)B:AgCl A:CuS 
+b)A and C are both black
+الدرجه كامله
+-----------------------------------------------------------------
+a)Ca(HCO3)2  gas x:CO2 
+b)Ca(HCO3)2 + H2SO4 = CaSO4 + 2H2O, The ppt. is white CaSO4
+الدرجه كامله
+-----------------------------------------------------------------
+a)X:HCO3 Y:S Z:SO3 
+b) no effect on A but on B the white ppt turns black
+الدرجه كامله
+-----------------------------------------------------------------
+a)X:S Y:H2S Z:NaCl 
+b)20/60×100 = 33.33% 
+c)A:PbS a black ppt , B: AgCl a white ppt that turns violet when exposed to sunlight and dissolves in ammonia solution
+الدرجه كامله
+-----------------------------------------------------------------
+a)A:HCl B:HI C:HBr  D:NO 
+b)X:NH3 Y:I2 Z:SO2 W:NO2 
+c)1) turns potassium dichromate from orange to green the magnetic increases from 0 to 3 
+2) turns the paper blue 
+3)Haber-bosch method , the catalyst is iron
+الدرجه كامله
+-----------------------------------------------------------------
+a)A: z:Ca(HCO3)2 gas x:CO2 
+b)by adding dil hcl 
+c)BaSO4 , PbSO4
+الدرجه كامله
+----------------------------------------------------------------
